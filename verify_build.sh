@@ -21,7 +21,7 @@
 
 set -euo pipefail
 
-REPO_URL="https://github.com/mrivassnj-svg/SHAPE_Core.git"
+REPO_URL="https://github.com/mrivassnj-svg/shapexcore.git"
 WORK_DIR="$(mktemp -d /tmp/SHAPE_verify_XXXXXX)"
 
 GREEN='\033[0;32m'
